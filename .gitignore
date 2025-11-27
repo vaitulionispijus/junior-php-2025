@@ -11,3 +11,9 @@
 
 /.idea
 
+###> phpunit/phpunit ###
+/.phpunit.cache/
+/coverage/
+###< phpunit/phpunit ###
+
+src/Controller/ApiController.php
